@@ -41,6 +41,13 @@ class Storage:
         return None
 
     def search(self, q: str) -> List[Dict]:
+        def score(it):
+            t=it.get("title","" ).lower(); n=it.get("notes","" ).lower();
+            c=it.get("content","" ).lower(); ql=q.lower(); sc=0
+            if ql in t: sc+=3
+            if ql in n: sc+=2
+            if ql in c: sc+=1
+            return sc
         ql = q.lower()
         res: List[Dict] = []
         for it in self.iter():
