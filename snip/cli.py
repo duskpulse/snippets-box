@@ -48,7 +48,7 @@ def main(argv=None) -> int:
             print(f"{it['id']}\t{it['title']}\t{','.join(it['tags'])}")
         return 0
     elif args.cmd == "show":
-        it = store.get(args.id)
+        it = store.get(args.id) or next((x for x in store.iter() if x['id'].startswith(args.id)), None)
         if not it:
             print("not found")
             return 1
