@@ -13,9 +13,9 @@ Roadmap
 - v1: add, list, view commands
 - v2: search with scoring
 - v3: edit, delete, import/export
-- v4: optional TUI
+- v4: optional TUI later
 
-Usage (planned)
+Usage
 - `snip add --title "..." --lang js --tags util,array --file path`
 - `snip list --tag util`
 - `snip show <id>`
