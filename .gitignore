@@ -1,0 +1,9 @@
+node_modules
+AGENTS.md
+*.log
+dist
+tmp
+__pycache__
+.DS_Store
+coverage
+build

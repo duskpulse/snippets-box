@@ -1,0 +1,10 @@
+[project]
+name = "snippets-box"
+version = "0.0.1"
+description = "CLI to collect and search code snippets"
+authors = [{name = "Private"}]
+requires-python = ">=3.9"
+
+[project.scripts]
+snip = "snip.cli:main"
+
